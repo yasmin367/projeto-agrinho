@@ -1,0 +1,53 @@
+<!DOCTYPE html>
+<html lang="pt-BR">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Agrinho - Calendário de Plantio</title>
+    <link rel="stylesheet" href="calendario.css">
+</head>
+<body>
+
+    <header>
+        <h1>Calendário de Plantio Interativo</h1>
+        <p>Descubra o que plantar na sua horta de acordo com o mês do ano!</p>
+    </header>
+
+    <main class="container">
+        <label for="meses">Escolha o mês atual:</label>
+        <select id="meses" onchange="atualizarCalendario()">
+            <option value="">-- Selecione um mês --</option>
+            <option value="janeiro">Janeiro</option>
+            <option value="abril">Abril</option>
+            <option value="julho">Julho</option>
+            <option value="outubro">Outubro</option>
+        </select>
+
+        <section id="painel-plantio" class="painel hidden">
+            <h2 id="nome-mes"></h2>
+            
+            <div class="info-grid">
+                <div class="card">
+                    <h3>🌱 O que plantar</h3>
+                    <p id="plantas-mes"></p>
+                </div>
+                <div class="card">
+                    <h3>⏱️ Tempo até a colheita</h3>
+                    <p id="tempo-colheita"></p>
+                </div>
+            </div>
+
+            <div class="dica-box">
+                <h3>💡 Dica do Agrinho</h3>
+                <p id="dica-mes"></p>
+            </div>
+        </section>
+    </main>
+
+    <footer>
+        <p>Projeto Agrinho 2026 - Tecnologia e Sustentabilidade</p>
+    </footer>
+
+    <script src="calendario.js"></script>
+</body>
+</html>
